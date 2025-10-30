@@ -1,0 +1,49 @@
+/* External CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+h1{
+    color: blue;
+    text-align: center;
+    font-size: 5rem;
+}
+.para{
+    color: green;
+    font-size: 2rem;
+    text-align: justify;
+    text-align: center;
+}
+#btn{
+    text-align: center;
+    background-color: #ff3368;
+    color: #fff;
+    font-size: 2rem;
+     padding: 10px 1%;
+     text-decoration: none;
+     border-radius: 10px;
+}
+#btn:hover{
+    background-color: #000;
+}
+body{
+    width: 90%;
+    height: 100vh;
+    /* background-image: linear-gradient(red,yellow); */
+    background-image: radial-gradient(circle,red,yellow,rgb(67, 67, 197));
+    background-repeat: no-repeat;
+}
